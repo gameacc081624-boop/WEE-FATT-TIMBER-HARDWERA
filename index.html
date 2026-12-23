@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Wee Fatt Timber Hardware Sdn. Bhd. — hardware and building materials supplier serving Klang and Selangor.">
+<meta name="theme-color" content="#101010">
+<title>Wee Fatt Timber Hardware Sdn. Bhd.</title>
+<style>
+:root{--bg:#101010;--panel:#191919;--panel2:#222;--gold:#d8b65c;--gold2:#f3df9b;--text:#f7f3e8;--muted:#c6c0b1;--line:#39352b;--green:#1f9d68}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(16,16,16,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 0}.brand{display:flex;align-items:center;gap:12px;min-width:0}.brand img{width:58px;height:58px;object-fit:cover;border-radius:10px;border:1px solid #8e773d}.brand strong{display:block;color:var(--gold2);font-size:15px;letter-spacing:1px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.2px}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}nav a{font-size:13px;color:#e5dfd0}nav a:hover{color:var(--gold2)}
+.lang{background:#25231e;color:var(--gold2);border:1px solid #67572f;border-radius:30px;padding:8px 12px}
+.hero{padding:72px 0 58px;background:radial-gradient(ellipse at 75% 20%,#493b1d 0,transparent 38%),linear-gradient(135deg,#151515,#080808)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:bold}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.12;margin:14px 0;color:#fff}.hero h1 span{color:var(--gold2)}.lead{color:#d4cdbd;max-width:620px;font-size:17px}.hero-logo{background:#090909;border:1px solid #5e4d25;border-radius:20px;padding:14px;box-shadow:0 18px 60px #0008}.hero-logo img{display:block;width:100%;border-radius:12px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:8px;font-weight:bold;font-size:14px}.btn-gold{background:linear-gradient(120deg,var(--gold),var(--gold2));color:#17130a}.btn-outline{border:1px solid #8d7741;color:var(--gold2)}
+section{padding:66px 0}.section-head{max-width:720px;margin-bottom:28px}.kicker{color:var(--gold);font-size:12px;letter-spacing:2px;font-weight:bold}.section-head h2{font-size:clamp(27px,4vw,38px);margin:7px 0 8px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#202020,#151515);border:1px solid var(--line);border-radius:14px;padding:22px;min-height:170px}.card .symbol{font-size:28px;color:var(--gold2)}.card h3{margin:10px 0 5px;color:var(--gold2);font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+.about{background:#171717;border-top:1px solid #29251c;border-bottom:1px solid #29251c}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.feature{border:1px solid var(--line);border-radius:10px;padding:15px;color:#e9e1cf}.feature b{display:block;color:var(--gold2);font-size:14px}.feature span{font-size:12px;color:var(--muted)}
+.delivery-box{background:linear-gradient(120deg,#302716,#171717);border:1px solid #5c4a24;border-radius:16px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}.contact-card h3{color:var(--gold2);margin-top:0}.contact-card p{color:var(--muted);margin:8px 0}.contact-card a.inline{color:var(--gold2);text-decoration:underline;text-underline-offset:3px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:#aaa28f;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.float-wa{position:fixed;right:20px;bottom:20px;background:var(--green);color:white;padding:13px 17px;border-radius:40px;font-weight:bold;box-shadow:0 8px 24px #0008;z-index:20}
+[lang="zh"] .en,[lang="zh"] .ms{display:none}[lang="en"] .zh,[lang="en"] .ms{display:none}[lang="ms"] .zh,[lang="ms"] .en{display:none}
+@media(max-width:800px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:48px 0}.hero-logo{max-width:420px}.grid{grid-template-columns:repeat(2,1fr)}nav{display:none}.delivery-box{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.brand img{width:48px;height:48px}.brand strong{font-size:12px}.lang{padding:7px 9px}.hero h1{font-size:36px}section{padding:48px 0}.float-wa{right:12px;bottom:12px}}
+</style>
+</head>
+<body lang="en">
+<header><div class="wrap nav">
+  <a class="brand" href="#home"><img src="assets/wee-fatt-logo.jpg" alt="Wee Fatt Timber Hardware logo"><span><strong>WEE FATT</strong><small>TIMBER HARDWARE SDN. BHD.</small></span></a>
+  <nav><a href="#home">Home</a><a href="#about">About</a><a href="#products">Products</a><a href="#delivery">Delivery</a><a href="#contact">Contact</a></nav>
+  <select class="lang" aria-label="Choose language" onchange="document.body.lang=this.value">
+    <option value="en">English</option><option value="zh">中文</option><option value="ms">Bahasa Melayu</option>
+  </select>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">KLANG • SHAH ALAM • SELANGOR</div>
+    <h1 class="en">Your One-Stop <span>Hardware & Building Materials</span> Supplier</h1>
+    <h1 class="zh">您的一站式<span>五金与建筑材料</span>供应商</h1>
+    <h1 class="ms">Pembekal <span>Perkakasan & Bahan Binaan</span> Sehenti Anda</h1>
+    <p class="lead en">Quality materials. Reliable service. Your trusted partner for hardware and building material enquiries.</p>
+    <p class="lead zh">提供五金用品及建筑材料，欢迎承包商、企业及个人顾客联系询价。</p>
+    <p class="lead ms">Membekalkan barangan perkakasan dan bahan binaan. Kontraktor, perniagaan dan pelanggan individu dialu-alukan.</p>
+    <div class="actions"><a class="btn btn-gold" href="https://wa.me/601116320053?text=Hello%20Wee%20Fatt%2C%20I%20would%20like%20to%20enquire%20about%20your%20products." target="_blank" rel="noopener">WhatsApp Us / 联系询价</a><a class="btn btn-outline" href="#products">Explore Products / 查看产品</a></div>
+  </div>
+  <div class="hero-logo"><img src="assets/wee-fatt-logo.jpg" alt="Wee Fatt gold house logo"></div>
+</div></section>
+
+<section id="about"><div class="wrap about-grid">
+  <div class="section-head">
+    <div class="kicker">ABOUT US / 关于我们 / MENGENAI KAMI</div>
+    <h2 class="en">Your Building Materials Partner</h2><h2 class="zh">值得信赖的建筑材料伙伴</h2><h2 class="ms">Rakan Pembekal Bahan Binaan Anda</h2>
+    <p class="en">Wee Fatt Timber Hardware Sdn. Bhd. supplies hardware and building materials. We welcome enquiries from contractors, businesses and individual customers.</p>
+    <p class="zh">Wee Fatt Timber Hardware Sdn. Bhd. 提供各类五金用品及建筑材料，欢迎承包商、企业及个人顾客联系采购。</p>
+    <p class="ms">Wee Fatt Timber Hardware Sdn. Bhd. membekalkan pelbagai barangan perkakasan dan bahan binaan. Pertanyaan daripada kontraktor, perniagaan dan pelanggan individu dialu-alukan.</p>
+  </div>
+  <div class="feature-list">
+    <div class="feature"><b>Wide Product Range</b><span>多种产品选择 • Pelbagai pilihan produk</span></div>
+    <div class="feature"><b>Product Enquiries</b><span>产品询价 • Pertanyaan produk</span></div>
+    <div class="feature"><b>Delivery Arrangement</b><span>送货安排 • Pengaturan penghantaran</span></div>
+    <div class="feature"><b>Klang Service Area</b><span>巴生服务地区 • Kawasan Klang</span></div>
+  </div>
+</div></section>
+
+<section id="products"><div class="wrap">
+  <div class="section-head"><div class="kicker">PRODUCT CATEGORIES / 产品分类 / KATEGORI PRODUK</div>
+    <h2 class="en">Our Products</h2><h2 class="zh">我们的产品</h2><h2 class="ms">Produk Kami</h2>
+    <p class="en">Contact us for product specifications, availability and quotations.</p><p class="zh">如需产品规格、库存及报价，请通过 WhatsApp 联系我们。</p><p class="ms">Hubungi kami untuk spesifikasi produk, ketersediaan dan sebut harga.</p>
+  </div>
+  <div class="grid">
+    <article class="card"><div class="symbol">🪵</div><h3>Timber / 木材 / Kayu</h3><p>Timber and wood materials. 木材及木制材料。</p></article>
+    <article class="card"><div class="symbol">▦</div><h3>Cement / 水泥 / Simen</h3><p>Cement and related building products. 水泥及相关建筑材料。</p></article>
+    <article class="card"><div class="symbol">▤</div><h3>Sand Brick / 沙砖 / Bata Pasir</h3><p>Cement sand bricks for construction. 建筑用沙砖。</p></article>
+    <article class="card"><div class="symbol">⛰</div><h3>Sand / 建筑沙 / Pasir</h3><p>Sand for building and construction use. 建筑工程用沙。</p></article>
+    <article class="card"><div class="symbol">⬛</div><h3>Granite Kerb / 花岗岩路缘石 / Kerb Granit</h3><p>Granite kerb products. 花岗岩路缘石产品。</p></article>
+    <article class="card"><div class="symbol">🔧</div><h3>Hardware / 五金用品 / Perkakasan</h3><p>Hardware supplies and other building materials. 五金用品及其他建筑材料。</p></article>
+  </div>
+  <div class="actions"><a class="btn btn-gold" href="https://wa.me/601116320053?text=Hello%20Wee%20Fatt%2C%20please%20send%20me%20your%20product%20catalogue." target="_blank" rel="noopener">Request Product Information</a></div>
+</div></section>
+
+<section class="about" id="delivery"><div class="wrap">
+  <div class="delivery-box">
+    <div><div class="kicker">DELIVERY SERVICE / 送货服务 / PENGHANTARAN</div>
+      <h2 class="en">Ask Us About Delivery</h2><h2 class="zh">欢迎询问送货安排</h2><h2 class="ms">Tanya Kami Tentang Penghantaran</h2>
+      <p class="en">Delivery arrangements and charges depend on location, quantity and transport requirements.</p>
+      <p class="zh">送货安排及费用将根据地点、数量和运输要求而定。</p>
+      <p class="ms">Pengaturan dan caj penghantaran bergantung pada lokasi, kuantiti dan keperluan pengangkutan.</p>
+    </div>
+    <a class="btn btn-gold" href="https://wa.me/601116320053?text=Hello%20Wee%20Fatt%2C%20I%20would%20like%20to%20ask%20about%20delivery." target="_blank" rel="noopener">Ask About Delivery</a>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="section-head"><div class="kicker">CONTACT / 联系我们 / HUBUNGI KAMI</div><h2>Wee Fatt Timber Hardware Sdn. Bhd.</h2><p>We welcome your product and quotation enquiries.</p></div>
+  <div class="contact-grid">
+    <div class="contact-card"><h3>Contact Details / 联系资料</h3>
+      <p><b>WhatsApp:</b> <a class="inline" href="https://wa.me/601116320053" target="_blank" rel="noopener">011-1632 0053</a></p>
+      <p><b>Business Days:</b> Monday – Saturday</p>
+      <p><b>营业日：</b>星期一至星期六</p>
+      <p><b>Hari Operasi:</b> Isnin – Sabtu</p>
+      <p><b>Service Area:</b> Klang / Selangor</p>
+    </div>
+    <div class="contact-card"><h3>Our Location / 公司地址</h3>
+      <p>Wee Fatt Timber Hardware Sdn Bhd<br>Wee Fatt Store<br>LOT 18930 Kg Jalan Kebun Batu 8<br>Seksyen 30, 40460 Shah Alam<br>Selangor, Malaysia</p>
+      <a class="inline" href="https://www.google.com/maps/search/?api=1&query=Wee+Fatt+Timber+Hardware+Sdn+Bhd+LOT+18930+Kg+Jalan+Kebun+Batu+8+Seksyen+30+40460+Shah+Alam+Selangor" target="_blank" rel="noopener">Open in Google Maps / 打开地图</a>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Wee Fatt Timber Hardware Sdn. Bhd.</span><span>Hardware • Timber • Building Materials</span></div></footer>
+<a class="float-wa" href="https://wa.me/601116320053?text=Hello%20Wee%20Fatt%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener">☏ WhatsApp</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
